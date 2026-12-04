@@ -536,3 +536,9 @@ a.contact-item-card:hover { border-color: rgba(249, 115, 22, 0.4); transform: tr
   .contact-form { padding: 1.5rem; }
 }
 .project-links { display: inline-flex; align-items: center; gap: 0.9rem; }
+.certs-column { display: flex; flex-direction: column; gap: 1rem; }
+.cert-preview { display: block; margin-bottom: 1rem; border-radius: 8px; overflow: hidden;
+  border: 1px solid var(--border-strong); background: #fff; }
+.cert-preview img { display: block; width: 100%; height: auto; transition: transform 0.3s ease; }
+.cert-preview:hover img { transform: scale(1.03); }
+.cert-skills { color: var(--text-muted); font-size: 0.85rem; margin: 0.35rem 0 0.75rem; line-height: 1.5; }
