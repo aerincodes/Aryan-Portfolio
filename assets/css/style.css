@@ -535,3 +535,4 @@ a.contact-item-card:hover { border-color: rgba(249, 115, 22, 0.4); transform: tr
   .hero-actions .btn { flex: 1 1 100%; }
   .contact-form { padding: 1.5rem; }
 }
+.project-links { display: inline-flex; align-items: center; gap: 0.9rem; }

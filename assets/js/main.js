@@ -3,7 +3,7 @@
 // ==========================================================================
 
 const CONTACT_EMAIL = 'aryanprof2308@gmail.com';
-const PHOTO_PATH = 'assets/images/aryan.jpg';
+const PHOTO_PATH = 'assets/images/aryan.jpeg';
 
 // ---------- Mobile navigation ----------
 const navToggle = document.getElementById('nav-toggle');
@@ -63,7 +63,7 @@ if ('IntersectionObserver' in window) {
 // ---------- Profile photo: shown automatically once assets/images/aryan.jpg exists ----------
 (function loadProfilePhoto() {
   const card = document.querySelector('.about-image-card');
-  if (!card) return;
+  if (!card || card.querySelector('img')) return; // photo is already in the page
   const img = new Image();
   img.src = PHOTO_PATH;
   img.alt = 'Aryan Harpal';
