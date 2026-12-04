@@ -4,18 +4,18 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
-  <title>Aryan Harpal | Network Engineer &amp; Web Developer</title>
+  <title>Aryan Harpal | Web Developer &amp; AI Executive</title>
   <meta name="description"
-    content="Aryan Harpal, network engineer and web developer in Udaipur. Network, WiFi and CCTV deployment, desktop support, and Python/Flask web apps." />
+    content="Aryan Harpal, web developer and AI Executive in Udaipur. Full-stack web apps built with Python, Flask and AI." />
   <meta name="theme-color" content="#0b1120" />
   <link rel="canonical" href="https://aerincodes.github.io/Aryan-Portfolio/" />
 
   <!-- Link previews (LinkedIn, WhatsApp, X) -->
   <meta property="og:type" content="website" />
   <meta property="og:url" content="https://aerincodes.github.io/Aryan-Portfolio/" />
-  <meta property="og:title" content="Aryan Harpal | Network Engineer &amp; Web Developer" />
+  <meta property="og:title" content="Aryan Harpal | Web Developer &amp; AI Executive" />
   <meta property="og:description"
-    content="Network, WiFi and CCTV deployment, desktop support, and Python/Flask web apps." />
+    content="Full-stack web apps built with Python, Flask and AI." />
   <meta property="og:image" content="https://aerincodes.github.io/Aryan-Portfolio/assets/images/share-card.jpg" />
   <meta property="og:image:width" content="1200" />
   <meta property="og:image:height" content="630" />
@@ -46,125 +46,88 @@
   </header>
 
   <main id="main">
-    <section class="hero container" id="home">
-      <div class="hero-text">
-        <h1>Aryan Harpal</h1>
-        <p class="hero-role">Network engineer and web developer</p>
-        <p class="hero-intro">
-          I set up networks, WiFi and CCTV for business sites, and build web apps with Python and Flask. I'm based in
-          Udaipur, Rajasthan, and looking for a role in either field.
-        </p>
-        <div class="actions">
-          <a class="button" href="assets/resume/AryanResume_Final.pdf" download>Download resume</a>
-          <a class="text-link" href="https://github.com/aerincodes">GitHub</a>
-          <a class="text-link" href="https://www.linkedin.com/in/aryan-prof-9199b1343/">LinkedIn</a>
+    <section class="hero" id="home">
+      <div class="container hero-grid">
+        <div class="hero-text">
+          <h1>Aryan Harpal</h1>
+          <p class="hero-role">Web developer and AI Executive</p>
+          <p class="hero-intro">
+            I build full-stack apps with Python and Flask, like a diet planner that writes your week of meals with AI
+            and a workout planner that works around your injuries.
+          </p>
+          <div class="actions">
+            <a class="button" href="#projects">See my projects</a>
+            <a class="text-link" href="assets/resume/AryanResume_Final.pdf" download>Resume</a>
+            <a class="text-link" href="https://github.com/aerincodes">GitHub</a>
+            <a class="text-link" href="https://www.linkedin.com/in/aryan-prof-9199b1343/">LinkedIn</a>
+          </div>
         </div>
+        <img class="portrait" src="assets/images/aryan.jpeg" width="400" height="400" alt="Aryan Harpal" />
       </div>
-      <img class="portrait" src="assets/images/aryan.jpeg" width="400" height="400" alt="Aryan Harpal" />
     </section>
 
     <section class="container section" id="projects">
-      <h2>Web apps</h2>
-      <div class="apps">
-        <article>
-          <img src="assets/images/projects/diet-plan.webp" width="1200" height="750" loading="lazy"
-            alt="Diet plan results page showing BMI, daily calorie target and a macronutrient breakdown" />
-          <h3>AI Diet Plan Generator</h3>
-          <p>
-            Builds a 7-day meal plan around your body, goal, diet and allergies. OpenAI writes the plan, and a
-            rule-based engine takes over if the AI is unavailable, so you always get a result.
-          </p>
-          <p class="stack">Python, Flask, OpenAI API, SQLite, REST API</p>
-          <p class="links">
-            <!-- Demo was returning 503 on 4 Dec 2026. Uncomment once it loads again:
-            <a class="text-link" href="https://ai-diet-plan-generator.onrender.com">Live demo</a> -->
-            <a class="text-link" href="https://github.com/aerincodes/ai-diet-plan-generator">Source code</a>
-          </p>
+      <h2>Projects</h2>
+      <div class="projects">
+        <article class="project project-diet">
+          <div class="project-text">
+            <h3>AI Diet Plan Generator</h3>
+            <p>Builds a 7-day meal plan around your body, goal, diet and allergies. OpenAI writes the plan, and a rule-based engine takes over if the AI is unavailable.</p>
+            <p class="stack">Python, Flask, OpenAI API, SQLite, REST API</p>
+            <p class="links">
+              <!-- Demo was down on 4 Dec 2026. Uncomment once it loads again:
+              <a class="text-link" href="https://ai-diet-plan-generator.onrender.com">Live demo</a> -->
+              <a class="text-link" href="https://github.com/aerincodes/ai-diet-plan-generator">Source code</a>
+            </p>
+            <div class="screens" role="group" aria-label="AI Diet Plan Generator screens">
+              <button type="button" aria-pressed="true" data-src="assets/images/projects/diet-plan.webp"
+                data-alt="Diet plan results with BMI, daily calorie target and macronutrient breakdown">Results</button>
+              <button type="button" aria-pressed="false" data-src="assets/images/projects/diet-meals.webp"
+                data-alt="Meals for Monday and Tuesday with calories for each dish">Meals</button>
+              <button type="button" aria-pressed="false" data-src="assets/images/projects/diet-form.webp"
+                data-alt="Form asking for body details, goal, diet type and allergies">Form</button>
+            </div>
+          </div>
+          <img src="assets/images/projects/diet-plan.webp" width="1200" height="750" alt="Diet plan results with BMI, daily calorie target and macronutrient breakdown" />
         </article>
 
-        <article>
-          <img src="assets/images/projects/fitplanner.webp" width="1200" height="750" loading="lazy"
-            alt="FitPlanner dashboard showing the weekly workout plan and progress" />
-          <h3>FitPlanner</h3>
-          <p>
-            Generates a weekly workout plan for your goal, level and equipment, and skips exercises that clash with an
-            injury. Includes user accounts, progress tracking and PDF export.
-          </p>
-          <p class="stack">Python, Flask, SQLAlchemy, Bootstrap&nbsp;5, ReportLab</p>
-          <p class="links">
-            <a class="text-link" href="https://github.com/aerincodes/fit-planner">Source code</a>
-          </p>
+        <article class="project project-fit">
+          <div class="project-text">
+            <h3>FitPlanner</h3>
+            <p>Generates a weekly workout plan for your goal, level and equipment. Includes user accounts, progress tracking and PDF export.</p>
+            <p class="stack">Python, Flask, SQLAlchemy, Bootstrap&nbsp;5, ReportLab</p>
+            <p class="links">
+              <a class="text-link" href="https://github.com/aerincodes/fit-planner">Source code</a>
+            </p>
+            <div class="screens" role="group" aria-label="FitPlanner screens">
+              <button type="button" aria-pressed="true" data-src="assets/images/projects/fitplanner.webp"
+                data-alt="FitPlanner dashboard with the weekly plan and progress">Dashboard</button>
+              <button type="button" aria-pressed="false" data-src="assets/images/projects/fitplanner-plan.webp"
+                data-alt="A generated workout plan with daily targets and exercises">Workout</button>
+              <button type="button" aria-pressed="false" data-src="assets/images/projects/fitplanner-dark.webp"
+                data-alt="FitPlanner dashboard in dark mode">Dark mode</button>
+            </div>
+          </div>
+          <img src="assets/images/projects/fitplanner.webp" width="1200" height="750" alt="FitPlanner dashboard with the weekly plan and progress" />
         </article>
       </div>
-    </section>
-
-    <section class="container section network" id="networks">
-      <div>
-        <h2>Network setups</h2>
-        <p class="lead">
-          At Assure IT Infra I worked in a team that set up new client sites from scratch.
-        </p>
-        <h3>New restaurant</h3>
-        <p>Complete networking, WiFi and CCTV, handed over in full working condition.</p>
-        <h3>Client sites</h3>
-        <p>
-          Network, WiFi and surveillance setups using TP-Link routers, Cisco and Netgear switches, and Hikvision and
-          Secura CCTV systems.
-        </p>
-      </div>
-
-      <figure>
-        <svg viewBox="0 0 420 480" role="img" aria-labelledby="diagram-title">
-          <title id="diagram-title">Site layout: the internet feeds a TP-Link router, which provides WiFi and connects to
-            a Cisco or Netgear switch. The switch connects desktops, a NAS and a DVR with CCTV cameras.</title>
-          <g class="cable">
-            <path d="M210 44V88M210 146V196M210 254V316M63 316V285H357V316M357 374V424" />
-            <path class="wireless" d="M285 117H325" />
-          </g>
-          <g class="device">
-            <rect x="150" y="2" width="120" height="42" rx="4" />
-            <rect class="core" x="135" y="88" width="150" height="58" rx="4" />
-            <rect x="325" y="88" width="93" height="58" rx="4" />
-            <rect class="core" x="135" y="196" width="150" height="58" rx="4" />
-            <rect x="2" y="316" width="122" height="58" rx="4" />
-            <rect x="149" y="316" width="122" height="58" rx="4" />
-            <rect x="296" y="316" width="122" height="58" rx="4" />
-            <rect x="296" y="424" width="122" height="42" rx="4" />
-          </g>
-          <g class="label">
-            <text x="210" y="29">Internet</text>
-            <text class="on-core" x="210" y="113">Router</text>
-            <text x="371" y="113">WiFi</text>
-            <text class="on-core" x="210" y="221">Switch</text>
-            <text x="63" y="341">Desktops</text>
-            <text x="210" y="341">NAS</text>
-            <text x="357" y="341">DVR</text>
-            <text x="357" y="451">Cameras</text>
-          </g>
-          <g class="detail">
-            <text class="on-core" x="210" y="133">TP-Link</text>
-            <text x="371" y="133">Laptops</text>
-            <text class="on-core" x="210" y="241">Cisco, Netgear</text>
-            <text x="63" y="361">Remote support</text>
-            <text x="210" y="361">Shared drives</text>
-            <text x="357" y="361">Hikvision, Secura</text>
-          </g>
-        </svg>
-        <figcaption>A typical site, and the equipment I've worked with.</figcaption>
-      </figure>
     </section>
 
     <section class="container section split" id="experience">
       <h2>Experience</h2>
-      <div class="entry">
-        <p class="date">Feb 2025 &ndash; Aug 2025</p>
-        <h3>Desktop Support &amp; Network Intern</h3>
-        <p class="org">Assure IT Infra, Udaipur</p>
-        <ul>
-          <li>Set up networking, WiFi and CCTV for new client sites as part of a team.</li>
-          <li>Supported around four clients a day remotely, fixing antivirus, Outlook, Office and NAS drive problems.</li>
-          <li>Visited client sites to resolve faults that couldn't be fixed remotely.</li>
-        </ul>
+      <div>
+        <div class="entry">
+          <p class="date">Present</p>
+          <h3>AI Executive</h3>
+          <!-- Add the company and what you do here:
+          <p class="org">Company name, city</p> -->
+        </div>
+        <div class="entry">
+          <p class="date">Feb 2025 &ndash; Aug 2025</p>
+          <h3>Desktop Support &amp; Network Intern</h3>
+          <p class="org">Assure IT Infra, Udaipur</p>
+          <p class="org">Supported around four clients a day and helped set up networks at new sites.</p>
+        </div>
       </div>
     </section>
 
@@ -211,12 +174,11 @@
     <section class="container section split" id="skills">
       <h2>Skills</h2>
       <dl>
-        <div><dt>Networking</dt><dd>TCP/IP, LAN/WAN, router and switch configuration, WiFi setup, NAS drive mapping</dd></div>
-        <div><dt>Surveillance</dt><dd>CCTV and DVR installation</dd></div>
-        <div><dt>IT support</dt><dd>Remote and on-site support, Windows installation, hardware and software troubleshooting, Outlook and Office</dd></div>
-        <div><dt>Languages</dt><dd>Python, JavaScript, Java, C#, HTML, CSS</dd></div>
         <div><dt>Web</dt><dd>Flask, SQLAlchemy, SQLite, Bootstrap 5, Jinja2, REST APIs</dd></div>
-        <div><dt>Tools</dt><dd>Git, GitHub, Visual Studio, PyCharm, Claude, ChatGPT, Gemini</dd></div>
+        <div><dt>Languages</dt><dd>Python, JavaScript, Java, C#, HTML, CSS</dd></div>
+        <div><dt>AI</dt><dd>OpenAI API, Claude, ChatGPT, Gemini</dd></div>
+        <div><dt>Tools</dt><dd>Git, GitHub, Visual Studio, PyCharm</dd></div>
+        <div><dt>IT support</dt><dd>Troubleshooting, Windows, networking</dd></div>
       </dl>
     </section>
   </main>
@@ -224,7 +186,7 @@
   <footer class="contact" id="contact">
     <div class="container contact-grid">
       <div>
-        <h2>Hiring, or need a network or web app?</h2>
+        <h2>Have a web app in mind? Let&rsquo;s talk.</h2>
         <ul class="contact-list">
           <li><a href="mailto:aryanprof2308@gmail.com">aryanprof2308@gmail.com</a></li>
           <li><a href="tel:+919777887178">+91 97778 87178</a></li>

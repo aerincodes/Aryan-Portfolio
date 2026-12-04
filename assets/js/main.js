@@ -1,3 +1,14 @@
+// Project screens: buttons swap the screenshot shown in each project.
+document.querySelectorAll('.project').forEach(project => {
+  const image = project.querySelector(':scope > img');
+  const buttons = project.querySelectorAll('.screens button');
+  buttons.forEach(button => button.addEventListener('click', () => {
+    buttons.forEach(b => b.setAttribute('aria-pressed', b === button));
+    image.src = button.dataset.src;
+    image.alt = button.dataset.alt;
+  }));
+});
+
 // Contact form: opens WhatsApp or the visitor's email app with the message filled in.
 const CONTACT_EMAIL = 'aryanprof2308@gmail.com';
 const WHATSAPP_NUMBER = '919777887178';
