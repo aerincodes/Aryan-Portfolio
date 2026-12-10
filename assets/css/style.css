@@ -16,14 +16,15 @@
   --green: #4ade80;
   --radius: 14px;
   --shadow: 0 20px 50px -20px rgb(0 0 0 / .6);
-  --heading: 'Barlow Semi Condensed', 'Arial Narrow', sans-serif;
-  --body: 'Barlow', system-ui, sans-serif;
+  --heading: 'Bricolage Grotesque', 'Segoe UI', system-ui, sans-serif;
+  --body: 'Plus Jakarta Sans', 'Segoe UI', system-ui, sans-serif;
+  --serif: 'Fraunces', Georgia, serif;
   --header-h: 4.25rem;
 }
 
 *, *::before, *::after { box-sizing: border-box; }
 html { scroll-behavior: smooth; scroll-padding-top: calc(var(--header-h) + 1rem); -webkit-text-size-adjust: 100%; }
-body { margin: 0; background: var(--bg); color: var(--text); font: 400 1.0625rem/1.65 var(--body); }
+body { margin: 0; background: var(--bg); color: var(--text); font: 400 1rem/1.7 var(--body); -webkit-font-smoothing: antialiased; -moz-osx-font-smoothing: grayscale; }
 h1, h2, h3, p, ul, ol, dl, dd, figure { margin: 0; padding: 0; }
 ul, ol { list-style: none; }
 img, svg { display: block; max-width: 100%; height: auto; }
@@ -32,9 +33,10 @@ button { font: inherit; color: inherit; }
 :focus-visible { outline: 3px solid var(--orange); outline-offset: 3px; border-radius: 4px; }
 ::selection { background: var(--orange); color: var(--bg); }
 
-h1, h2 { font-family: var(--heading); font-weight: 700; line-height: 1.05; letter-spacing: -.01em; text-wrap: balance; }
+h1, h2 { font-family: var(--heading); font-weight: 700; line-height: 1.05; letter-spacing: -.022em; text-wrap: balance; font-variation-settings: 'opsz' 96; }
 h2 { font-size: clamp(2rem, 4.5vw, 2.875rem); }
-h3 { font-size: 1.25rem; font-weight: 600; line-height: 1.3; }
+h1 em, h2 em { font-family: var(--serif); font-style: italic; font-weight: 500; letter-spacing: -.02em; color: var(--orange-soft); }
+h3 { font-family: var(--heading); font-size: 1.25rem; font-weight: 600; line-height: 1.3; letter-spacing: -.015em; }
 p { text-wrap: pretty; }
 strong { font-weight: 600; color: var(--text); }
 
@@ -111,7 +113,7 @@ strong { font-weight: 600; color: var(--text); }
 }
 .hero-grid { display: grid; grid-template-columns: 1fr 22rem; gap: 4rem; align-items: center; }
 .status { display: inline-flex; align-items: center; gap: .6rem; margin-bottom: 1.5rem; padding: .4rem .9rem; border: 1px solid var(--line-strong); border-radius: 999px; background: rgb(19 29 51 / .7); color: var(--muted); font-size: .95rem; font-weight: 500; }
-h1 { font-size: clamp(2.75rem, 6.5vw, 4.75rem); line-height: 1; }
+h1 { font-size: clamp(2.75rem, 6.5vw, 4.75rem); font-weight: 700; line-height: 1.02; letter-spacing: -.012em; }
 h1 .accent { color: var(--orange); }
 .hero-intro { max-width: 38rem; margin: 1.5rem 0 2rem; color: var(--muted); font-size: 1.2rem; }
 .hero-meta { display: flex; flex-wrap: wrap; align-items: center; gap: .5rem; margin-top: 2.25rem; }
@@ -135,7 +137,7 @@ h1 .accent { color: var(--orange); }
 .facts { display: grid; grid-template-columns: repeat(4, 1fr); margin-top: 4.5rem; border: 1px solid var(--line); border-radius: var(--radius); background: rgb(19 29 51 / .55); }
 .facts > div { padding: 1.4rem 1.5rem; }
 .facts > div + div { border-left: 1px solid var(--line); }
-.facts dt { font: 700 2rem/1 var(--heading); color: var(--text); }
+.facts dt { font: 700 2.1rem/1 var(--heading); letter-spacing: -.03em; color: var(--text); }
 .facts dd { margin-top: .4rem; color: var(--muted); font-size: .95rem; line-height: 1.4; }
 
 /* Services */
@@ -168,7 +170,7 @@ h1 .accent { color: var(--orange); }
 .case-top { display: flex; align-items: center; gap: .75rem; margin-bottom: .75rem; }
 .case-num { font: 700 1rem/1 var(--heading); color: var(--dim); }
 .pill { padding: .2rem .7rem; border-radius: 999px; background: var(--orange-tint); color: var(--orange-soft); font-size: .82rem; font-weight: 600; }
-.case h3 { font: 700 2rem/1.1 var(--heading); }
+.case h3 { font: 700 2rem/1.1 var(--heading); letter-spacing: -.02em; }
 .case-sub { margin-top: .4rem; color: var(--muted); }
 .steps { margin-top: 1.5rem; border-top: 1px solid var(--line); }
 .steps > div { display: grid; grid-template-columns: 5.5rem 1fr; gap: 1rem; padding-block: .9rem; border-bottom: 1px solid var(--line); }
