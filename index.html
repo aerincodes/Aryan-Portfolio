@@ -43,7 +43,7 @@
   <link
     href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500..800&family=Plus+Jakarta+Sans:wght@400;500;600;700&family=Fraunces:ital,opsz,wght@1,9..144,500..700&display=swap"
     rel="stylesheet" />
-  <link rel="stylesheet" href="assets/css/style.css" />
+  <link rel="stylesheet" href="assets/css/style.css?v=4" />
 </head>
 
 <body>
@@ -112,9 +112,9 @@
           </p>
           <div class="actions">
             <a class="button" href="#projects">See my projects
-              <svg class="i" aria-hidden="true"><use href="#i-arrow" /></svg></a>
+              <svg class="i i-go" aria-hidden="true"><use href="#i-arrow" /></svg></a>
             <a class="button button-ghost" href="assets/resume/AryanResume_Final.pdf" download>
-              <svg class="i" aria-hidden="true"><use href="#i-download" /></svg>Download resume</a>
+              <svg class="i i-down" aria-hidden="true"><use href="#i-download" /></svg>Download resume</a>
           </div>
           <ul class="hero-meta">
             <li><a href="https://github.com/aerincodes" aria-label="GitHub">
@@ -139,11 +139,22 @@
 
       <div class="container">
         <dl class="facts">
-          <div><dt>2</dt><dd>Full-stack Flask apps on GitHub</dd></div>
-          <div><dt>7 mo</dt><dd>IT support &amp; networking internship</dd></div>
+          <div><dt><span data-count="2">2</span></dt><dd>Full-stack Flask apps on GitHub</dd></div>
+          <div><dt><span data-count="7">7</span> mo</dt><dd>IT support &amp; networking internship</dd></div>
           <div><dt>BCA</dt><dd>Mohanlal Sukhadia University, 2026</dd></div>
-          <div><dt>2</dt><dd>Cybersecurity job simulations (Tata, Deloitte)</dd></div>
+          <div><dt><span data-count="2">2</span></dt><dd>Cybersecurity job simulations (Tata, Deloitte)</dd></div>
         </dl>
+      </div>
+
+      <div class="ticker" aria-label="Technologies I use">
+        <ul class="ticker-track">
+          <li>Python</li><li>Flask</li><li>SQLAlchemy</li><li>OpenAI API</li><li>JavaScript</li><li>REST APIs</li>
+          <li>SQLite</li><li>Jinja2</li><li>Bootstrap 5</li><li>Git &amp; GitHub</li><li>Networking</li><li>Claude</li>
+        </ul>
+        <ul class="ticker-track" aria-hidden="true">
+          <li>Python</li><li>Flask</li><li>SQLAlchemy</li><li>OpenAI API</li><li>JavaScript</li><li>REST APIs</li>
+          <li>SQLite</li><li>Jinja2</li><li>Bootstrap 5</li><li>Git &amp; GitHub</li><li>Networking</li><li>Claude</li>
+        </ul>
       </div>
     </section>
 
@@ -454,7 +465,7 @@
     <img id="lightbox-img" src="" alt="" />
   </dialog>
 
-  <script src="assets/js/main.js"></script>
+  <script src="assets/js/main.js?v=4"></script>
 </body>
 
 </html>

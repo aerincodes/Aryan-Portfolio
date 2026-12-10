@@ -49,13 +49,78 @@ const sectionObserver = new IntersectionObserver(entries => {
 }, { rootMargin: '-45% 0px -50% 0px' });
 sections.forEach(section => sectionObserver.observe(section));
 
-// Fade sections in as they scroll into view.
+const reduceMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+const finePointer = window.matchMedia('(hover: hover) and (pointer: fine)').matches;
+
+// Stagger: items that share a parent fade in one after another.
+document.querySelectorAll('.reveal').forEach(el => {
+  const siblings = [...el.parentElement.children].filter(child => child.classList.contains('reveal'));
+  el.style.setProperty('--d', `${Math.min(siblings.indexOf(el), 5) * 110}ms`);
+});
+document.querySelectorAll('.stack-col li').forEach(chip => {
+  chip.style.setProperty('--i', [...chip.parentElement.children].indexOf(chip));
+});
+
+// Fade sections in as they scroll into view; the timeline line draws down.
 const revealObserver = new IntersectionObserver(entries => {
   entries.forEach(entry => {
-    if (entry.isIntersecting) { entry.target.classList.add('in'); revealObserver.unobserve(entry.target); }
+    if (!entry.isIntersecting) return;
+    const el = entry.target;
+    el.classList.add('in');
+    revealObserver.unobserve(el);
+    // Once revealed, swap to the quick hover transitions.
+    if (el.classList.contains('reveal')) setTimeout(() => el.classList.add('done'), 1700);
   });
 }, { rootMargin: '0px 0px -8% 0px' });
-document.querySelectorAll('.reveal').forEach(el => revealObserver.observe(el));
+document.querySelectorAll('.reveal, .timeline').forEach(el => revealObserver.observe(el));
+
+// Count the hero numbers up when they come into view.
+const countObserver = new IntersectionObserver(entries => {
+  entries.forEach(entry => {
+    if (!entry.isIntersecting) return;
+    countObserver.unobserve(entry.target);
+    const el = entry.target;
+    const target = Number(el.dataset.count);
+    if (reduceMotion) return;
+    const start = performance.now();
+    const duration = 1400;
+    const tick = now => {
+      const t = Math.min((now - start) / duration, 1);
+      el.textContent = Math.round(target * (1 - Math.pow(1 - t, 3)));
+      if (t < 1) requestAnimationFrame(tick);
+    };
+    el.textContent = '0';
+    requestAnimationFrame(tick);
+  });
+}, { threshold: .6 });
+document.querySelectorAll('[data-count]').forEach(el => countObserver.observe(el));
+
+// Soft orange glow that follows the cursor on cards.
+if (finePointer && !reduceMotion) {
+  document.querySelectorAll('.service, .case, .stack-col, .cert, .contact-form').forEach(card => {
+    card.classList.add('spot');
+    card.addEventListener('pointermove', event => {
+      const rect = card.getBoundingClientRect();
+      card.style.setProperty('--mx', `${event.clientX - rect.left}px`);
+      card.style.setProperty('--my', `${event.clientY - rect.top}px`);
+    });
+    card.addEventListener('pointerleave', () => {
+      card.style.removeProperty('--mx');
+      card.style.removeProperty('--my');
+    });
+  });
+
+  // Portrait tilts toward the cursor.
+  const portraitCard = document.querySelector('.portrait-card');
+  const portrait = portraitCard.querySelector('.portrait');
+  portraitCard.addEventListener('pointermove', event => {
+    const rect = portraitCard.getBoundingClientRect();
+    const x = (event.clientX - rect.left) / rect.width - .5;
+    const y = (event.clientY - rect.top) / rect.height - .5;
+    portrait.style.transform = `perspective(900px) rotateY(${x * 10}deg) rotateX(${-y * 10}deg) scale(1.02)`;
+  });
+  portraitCard.addEventListener('pointerleave', () => { portrait.style.transform = ''; });
+}
 
 // Project screens: buttons swap the screenshot shown in each project.
 document.querySelectorAll('.case').forEach(project => {
