@@ -1,2 +1,3 @@
-Put your resume PDF here, named exactly:  Aryan_Harpal_Resume.pdf
-The "Download Resume" button on the website links to this file.
+The resume PDF lives here, named exactly:  AryanResume_Final.pdf
+The "Download Resume" buttons on the website link to this file.
+It is printed from resume.html (Chrome/Edge > Print > Save as PDF, A4).
