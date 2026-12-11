@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Aryan Harpal - Resume</title>
+<meta name="author" content="Aryan Harpal">
+<meta name="description" content="Resume of Aryan Harpal, Python and Flask Web Developer and AI Executive, Udaipur, Rajasthan">
+<meta name="keywords" content="Python, Flask, Web Developer, Full-Stack, OpenAI API, REST API, SQLAlchemy, SQLite, JavaScript, AI">
+<!--
+  ATS notes (keep these when editing):
+  - Single column, no tables, images, icons or text boxes, so parsers read top to bottom.
+  - Standard section headings (Summary, Skills, Experience, Projects, Education, Certifications).
+  - Links are written out as text, because many ATS ignore hyperlinks.
+  - Plain separators ( | and commas ) instead of special bullets in running text.
+  Print: Chrome/Edge > Print > Save as PDF, A4, margins "Default", "Background graphics" off.
+-->
+<style>
+  @page { size: A4; margin: 11mm 14mm 10mm; }
+  * { box-sizing: border-box; }
+  html { -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+  body { font-family: Arial, Helvetica, sans-serif; font-size: 10pt; line-height: 1.33; color: #1a1a1a; margin: 0; }
+  a { color: inherit; text-decoration: none; }
+
+  /* Header */
+  header { text-align: center; padding-bottom: 6px; border-bottom: 2.5px solid #1f3864; }
+  h1 { font-size: 22pt; color: #1f3864; margin: 0; letter-spacing: 1.5px; line-height: 1.1; }
+  .headline { font-size: 11pt; font-weight: bold; color: #333; margin: 3px 0 3px; }
+  .contact { font-size: 9pt; color: #333; line-height: 1.5; }
+  .nw, .contact a { white-space: nowrap; }
+  .contact a { color: #1f3864; }
+  .sep { color: #999; padding: 0 5px; }
+
+  /* Sections */
+  section { margin-top: 8px; }
+  h2 { font-size: 11pt; color: #1f3864; text-transform: uppercase; letter-spacing: 1px;
+       border-bottom: 1px solid #1f3864; padding-bottom: 1px; margin: 0 0 4px; }
+  p { margin: 0; }
+
+  /* Entries */
+  .entry { margin-bottom: 6px; break-inside: avoid; }
+  .entry:last-child { margin-bottom: 0; }
+  .row { display: flex; justify-content: space-between; align-items: baseline; gap: 12px; }
+  .title { font-weight: bold; font-size: 10.3pt; }
+  .right { font-size: 9.3pt; color: #444; white-space: nowrap; }
+  .right a { color: #1f3864; }
+  .org { color: #333; font-style: italic; }
+  .tech { font-size: 9.3pt; color: #333; margin: 0 0 1px; }
+  .tech b { color: #1f3864; }
+  ul { margin: 2px 0 0; padding-left: 16px; }
+  li { margin-bottom: 1px; padding-left: 2px; }
+
+  /* Skills */
+  .skills p { margin-bottom: 1px; }
+  .skills b { display: inline-block; min-width: 142px; }
+</style>
+</head>
+<body>
+
+<header>
+  <h1>ARYAN HARPAL</h1>
+  <p class="headline">Python &amp; Flask Web Developer | AI Automation Developer</p>
+  <p class="contact">
+    <span class="nw">Udaipur, Rajasthan, India</span><span class="sep">|</span><span class="nw">+91 97778 87178</span><span class="sep">|</span><a href="mailto:aryanprof2308@gmail.com">aryanprof2308@gmail.com</a><br>
+    <a href="https://aerincodes.github.io/Aryan-Portfolio/">aerincodes.github.io/Aryan-Portfolio</a><span class="sep">|</span><a href="https://github.com/aerincodes">github.com/aerincodes</a><span class="sep">|</span><a href="https://www.linkedin.com/in/aryan-prof-9199b1343">linkedin.com/in/aryan-prof-9199b1343</a>
+  </p>
+</header>
+
+<section>
+  <h2>Summary</h2>
+  <p>Web developer with hands-on experience building full-stack web applications in Python and Flask, including an <span class="nw">AI-powered</span> diet planner built on the OpenAI API and a workout planner with user authentication, a relational database and PDF export. Currently building AI automation and internal tools that solve business problems, with a background in IT support. BCA graduate (2026) seeking Web Developer or Python Developer roles.</p>
+</section>
+
+<section class="skills">
+  <h2>Technical Skills</h2>
+  <p><b>Languages:</b> Python, JavaScript, Java, C#, HTML5, CSS3, SQL</p>
+  <p><b>Frameworks &amp; Libraries:</b> Flask, Flask-Login, Flask-WTF, Jinja2, SQLAlchemy, Bootstrap 5, ReportLab</p>
+  <p><b>Web Development:</b> Full-stack development, REST APIs, JSON, user authentication, responsive design</p>
+  <p><b>Databases:</b> SQLite, SQLAlchemy ORM, relational database design</p>
+  <p><b>AI &amp; Automation:</b> OpenAI API, ChatGPT, Claude, Gemini, workflow automation, internal tool development</p>
+  <p><b>Developer Tools:</b> Git, GitHub, PyCharm, Visual Studio, IntelliJ IDEA, XAMPP</p>
+  <p><b>IT Support:</b> Hardware and software troubleshooting, Windows, networking, CCTV setup</p>
+</section>
+
+<section>
+  <h2>Projects</h2>
+
+  <div class="entry">
+    <div class="row"><span class="title">AI Diet Plan Generator</span><span class="right"><a href="https://github.com/aerincodes/ai-diet-plan-generator">github.com/aerincodes/ai-diet-plan-generator</a></span></div>
+    <p class="tech"><b>Tech:</b> Python, Flask, OpenAI API, SQLite, JavaScript, REST API</p>
+    <ul>
+      <li>Built a full-stack Flask web app that generates a personalised 7-day meal plan with 5 meals a day from a user's body details, fitness goal, diet type and allergies.</li>
+      <li>Integrated the OpenAI API for plan generation, with a rule-based fallback engine that runs if the AI call fails.</li>
+      <li>Implemented BMI, BMR, TDEE and macro calculations, and served plans through a JSON REST API.</li>
+    </ul>
+  </div>
+
+  <div class="entry">
+    <div class="row"><span class="title">FitPlanner: Workout Plan Generator</span><span class="right"><a href="https://github.com/aerincodes/fit-planner">github.com/aerincodes/fit-planner</a></span></div>
+    <p class="tech"><b>Tech:</b> Python, Flask, SQLAlchemy, Flask-Login, ReportLab, Bootstrap 5</p>
+    <ul>
+      <li>Developed a Flask web app that generates weekly workout plans for 4 goals and 3 skill levels, for gym or home.</li>
+      <li>Added Flask-Login authentication with hashed passwords, so users can only access their own plans.</li>
+      <li>Designed a 3-model SQLAlchemy database (users, plans, progress) with a weight-tracking dashboard chart.</li>
+      <li>Added PDF export with ReportLab, a dark mode, and exercise filtering based on the user's injuries.</li>
+    </ul>
+  </div>
+</section>
+
+<section>
+  <h2>Experience</h2>
+
+  <div class="entry">
+    <div class="row"><span class="title">AI Automation Developer (AI Executive)</span><span class="right">Nov 2026 – Present</span></div>
+    <p class="org">Golden Birds Mining Pvt. Ltd.</p>
+    <ul>
+      <li>Build AI-powered automation and custom internal tools that solve day-to-day operational problems across teams.</li>
+      <li>Develop file-conversion and data-processing tools for CAD and GIS data, replacing slow manual steps.</li>
+      <li>Work with staff to understand their problems, turn requirements into working tools, and support them after rollout.</li>
+    </ul>
+  </div>
+
+  <div class="entry">
+    <div class="row"><span class="title">Desktop Support &amp; Network Intern</span><span class="right">Feb 2025 – Aug 2025</span></div>
+    <p class="org">Assure IT Infra, Udaipur, Rajasthan</p>
+    <ul>
+      <li>Resolved software, hardware and network issues for about 4 clients a day, both remotely and on-site.</li>
+      <li>Helped install and configure network, Wi-Fi and CCTV systems at new client sites.</li>
+    </ul>
+  </div>
+</section>
+
+<section>
+  <h2>Education</h2>
+  <div class="entry">
+    <div class="row"><span class="title">Bachelor of Computer Applications (BCA)</span><span class="right">2023 – 2026</span></div>
+    <p class="org">R.N.T PG College, Kapasan (Mohanlal Sukhadia University) | CGPA: 7.15</p>
+  </div>
+</section>
+
+<section>
+  <h2>Certifications</h2>
+  <div class="row"><span>Cybersecurity Analyst Job Simulation, Tata Group (Forage)</span><span class="right">Feb 2026</span></div>
+  <div class="row"><span>Cyber Job Simulation, Deloitte (Forage)</span><span class="right">Feb 2026</span></div>
+</section>
+
+</body>
+</html>
